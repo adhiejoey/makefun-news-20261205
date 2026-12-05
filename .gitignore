@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+news-image-20261205-kit/
+kit.tar.gz
+SESSION-BUILDER1.md
+.DS_Store
